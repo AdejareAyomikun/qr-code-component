@@ -1,0 +1,68 @@
+:root {
+  /* Colors */
+  --white: hsl(0, 0%, 100%);
+  --slate-300: hsl(212, 45%, 89%);
+  --slate-500: hsla(216, 32%, 22%, 1);
+  --slate-900: hsl(218, 44%, 22%);
+
+  /* Typography */
+  --font-family: 'Outfit', sans-serif;
+  --font-size-body: 15px;
+  --font-weight-regular: 400;
+  --font-weight-bold: 700;
+}
+
+
+/* Reset some defaults */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body styles */
+body {
+  background-color: var(--slate-300);
+  font-family: var(--font-family);
+  font-size: var(--font-size-body);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card{
+    background-color: var(--white);
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    max-width: 320px;
+    text-align: center;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.qr-image {
+  width: 100%;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Headings */
+h1, h2, h3 {
+  font-weight: var(--font-weight-bold);
+  color: var(--slate-900);
+}
+
+/* Paragraph */
+p {
+  font-size: var(--font-size-body);
+  color: var(--slate-300);
+}
+
+.attribution { 
+    font-size: 11px; 
+    text-align: center; 
+}
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}
